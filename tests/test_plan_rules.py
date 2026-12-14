@@ -35,7 +35,7 @@ class CheckTable(unittest.TestCase):
 
 class Approver(unittest.TestCase):
     """Launch plan check table: "Who approves a matched invoice, and does the amount change that? Assumed: AP team can
-    approve all". The setting stays, since the amount question is open for Halbrook."""
+    approve all". The setting stays, since the amount question is open for Vantore."""
 
     def test_the_settings_say_no_limit(self):
         self.assertEqual(json.loads(settings_mod.DEFAULT_PATH.read_text())["rules"]["approval_limit_usd"], "No limit")

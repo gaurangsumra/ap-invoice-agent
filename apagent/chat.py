@@ -252,7 +252,7 @@ class Chat:
         return "Done. The starting data is back, and every live change and added invoice is undone."
 
     # ---------- one message ----------
-    def reply(self, conversation, text, settings_client="Halbrook"):
+    def reply(self, conversation, text, settings_client="Vantore"):
         """Answer one message. Returns (text, blocks). Never raises: a failure becomes a plain message.
         What the answer cost goes in the run log as a chat row. A run started from chat logs its own row."""
         with usage.meter() as m:

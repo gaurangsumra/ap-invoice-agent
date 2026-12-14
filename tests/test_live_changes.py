@@ -15,7 +15,7 @@ import agent  # noqa: E402
 
 def make(**kw):
     d = data_io.load_seed()
-    return new_invoice.make(d, "Halbrook", kw.pop("as_of", "2026-12-11"), **kw)
+    return new_invoice.make(d, "Vantore", kw.pop("as_of", "2026-12-11"), **kw)
 
 
 def match_one(inv, as_of="2026-12-11"):

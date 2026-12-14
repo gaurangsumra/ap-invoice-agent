@@ -111,7 +111,7 @@ def _minutes(m):
     return int(m) if m == m.to_integral_value() else float(m)
 
 
-def payload(store, client_name="Halbrook", baseline=None):
+def payload(store, client_name="Vantore", baseline=None):
     runs = store.load_runs()
     baseline = baseline if baseline is not None else load_baseline()
     latest = next((r for r in reversed(runs) if r.get("kind") == "run"), None)
@@ -150,7 +150,7 @@ def make_handler(store_factory, client_name):
     return Handler
 
 
-def start(store_factory, client_name="Halbrook", host=HOST, port=PORT):
+def start(store_factory, client_name="Vantore", host=HOST, port=PORT):
     """Serve in a background thread. Returns the server (server.shutdown() stops it)."""
     server = ThreadingHTTPServer((host, port), make_handler(store_factory, client_name))
     threading.Thread(target=server.serve_forever, daemon=True, name="dashboard").start()

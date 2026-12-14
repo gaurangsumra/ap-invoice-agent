@@ -6,12 +6,12 @@ Never paste a key into a chat. Keys go only in `~/.ap-agent/.env`.
 ## 1. Test Gmail (5 min)
 
 1. Open a private browser window and go to accounts.google.com/signup.
-2. First name `Halbrook`, last name `AP Demo`.
-3. Choose your own address. Try `halbrook.ap.demo@gmail.com`. If it's taken, try `halbrook.apagent.demo` or `halbrook.ap.demo1`.
+2. First name `Vantore`, last name `AP Demo`.
+3. Choose your own address. Try `vantore.ap.demo@gmail.com`. If it's taken, try `vantore.apagent.demo` or `vantore.ap.demo1`.
 4. Verify with your phone. Skip all the optional extras.
 5. Stay signed in to this account in that window for steps 2 to 4.
 
-This inbox is the agent's shared AP inbox. Vendor notes come back to it tagged, like `halbrook.ap.demo+lumenford@gmail.com`.
+This inbox is the agent's shared AP inbox. Vendor notes come back to it tagged, like `vantore.ap.demo+lumenford@gmail.com`.
 
 ## 2. Google Cloud (15 min), signed in as the test Gmail
 
@@ -43,12 +43,12 @@ While the app is in Testing mode, Google ends a sign-in after 7 days. So do step
 ## 3. Slack (12 min)
 
 1. Go to slack.com/get-started and create a workspace with the test Gmail.
-   - Workspace name: `Halbrook AP Demo`
+   - Workspace name: `Vantore AP Demo`
    - Your name: `Maya` (you play the AP team)
    - Skip inviting teammates.
 2. Create three channels: `ap-agent`, `procurement`, `warehouse`.
 3. Go to api.slack.com/apps and click **Create New App > From a manifest**.
-   - Pick `Halbrook AP Demo`.
+   - Pick `Vantore AP Demo`.
    - Choose the **YAML** tab, delete what's there, and paste all of `prototype/setup/slack-app-manifest.yaml`.
    - Click **Next**, then **Create**.
 4. Click **Install to Workspace**, then **Allow**.

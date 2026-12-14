@@ -80,9 +80,9 @@ class TheNote(unittest.TestCase):
         self.assertEqual(msg["Subject"], "Revised invoice requested: QF-9002")
         self.assertIn(f.what, body)
         self.assertIn("Could you reply with a revised invoice?", body)
-        self.assertIn("Maya, AP team, Halbrook", body)
+        self.assertIn("Maya, AP team, Vantore", body)
         self.assertNotIn("Prototype demo", body)   # a vendor email reads like one
-        self.assertTrue(body.rstrip().endswith("Maya, AP team, Halbrook"))
+        self.assertTrue(body.rstrip().endswith("Maya, AP team, Vantore"))
 
     def test_note_follows_the_copy_rules(self):
         for n in ("QF-9001", "QF-9002"):

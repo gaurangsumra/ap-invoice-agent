@@ -3,14 +3,14 @@
     "message_id": "msg-2026-12-03-qf2291",
     "email": {
       "from": "Quillfeather Fasteners <billing@quillfeather-fasteners.example>",
-      "subject": "Invoice QF-2291 for Halbrook",
+      "subject": "Invoice QF-2291 for Vantore",
       "received_at": "2026-12-03T08:12:00-08:00"
     },
     "invoice_number": "QF-2291",
     "vendor_name": "Quillfeather Fasteners",
     "invoice_date": "2026-11-30",
     "po_number": "PO-10401",
-    "bill_to": "Halbrook",
+    "bill_to": "Vantore",
     "currency": "USD",
     "lines": [
       {
@@ -37,14 +37,14 @@
     "message_id": "msg-2026-12-03-mb7713",
     "email": {
       "from": "Marrowstone Bearings <ar@marrowstone-bearings.example>",
-      "subject": "Invoice MB-7713 for Halbrook",
+      "subject": "Invoice MB-7713 for Vantore",
       "received_at": "2026-12-03T08:40:00-08:00"
     },
     "invoice_number": "MB-7713",
     "vendor_name": "Marrowstone Bearings",
     "invoice_date": "2026-12-01",
     "po_number": "PO-10402",
-    "bill_to": "Halbrook",
+    "bill_to": "Vantore",
     "currency": "USD",
     "lines": [
       {
@@ -63,14 +63,14 @@
     "message_id": "msg-2026-12-04-fp5520",
     "email": {
       "from": "Fernhollow Packaging <billing@fernhollow-packaging.example>",
-      "subject": "Invoice FP-5520 for Halbrook",
+      "subject": "Invoice FP-5520 for Vantore",
       "received_at": "2026-12-04T09:05:00-08:00"
     },
     "invoice_number": "FP-5520",
     "vendor_name": "Fernhollow Packaging",
     "invoice_date": "2026-12-01",
     "po_number": "PO-10403",
-    "bill_to": "Halbrook",
+    "bill_to": "Vantore",
     "currency": "USD",
     "lines": [
       {
@@ -89,14 +89,14 @@
     "message_id": "msg-2026-12-04-le0918",
     "email": {
       "from": "Lumenford Electrical <invoices@lumenford-electrical.example>",
-      "subject": "Invoice LE-0918 for Halbrook",
+      "subject": "Invoice LE-0918 for Vantore",
       "received_at": "2026-12-04T09:31:00-08:00"
     },
     "invoice_number": "LE-0918",
     "vendor_name": "Lumenford Electrical",
     "invoice_date": "2026-12-02",
     "po_number": "PO-10404",
-    "bill_to": "Halbrook",
+    "bill_to": "Vantore",
     "currency": "USD",
     "lines": [
       {
@@ -115,14 +115,14 @@
     "message_id": "msg-2026-12-04-pg3307",
     "email": {
       "from": "Pebblecrest Gaskets <billing@pebblecrest-gaskets.example>",
-      "subject": "Invoice PG-3307 for Halbrook",
+      "subject": "Invoice PG-3307 for Vantore",
       "received_at": "2026-12-04T10:02:00-08:00"
     },
     "invoice_number": "PG-3307",
     "vendor_name": "Pebblecrest Gaskets",
     "invoice_date": "2026-12-02",
     "po_number": "PO-10405",
-    "bill_to": "Halbrook",
+    "bill_to": "Vantore",
     "currency": "USD",
     "lines": [
       {
@@ -141,14 +141,14 @@
     "message_id": "msg-2026-12-04-th4410",
     "email": {
       "from": "Tindlewood Hydraulics <invoices@tindlewood-hydraulics.example>",
-      "subject": "Invoice TH-4410 for Halbrook",
+      "subject": "Invoice TH-4410 for Vantore",
       "received_at": "2026-12-04T10:45:00-08:00"
     },
     "invoice_number": "TH-4410",
     "vendor_name": "Tindlewood Hydraulics",
     "invoice_date": "2026-12-02",
     "po_number": "PO-10406",
-    "bill_to": "Halbrook",
+    "bill_to": "Vantore",
     "currency": "USD",
     "lines": [
       {
@@ -167,14 +167,14 @@
     "message_id": "msg-2026-12-04-bs1182",
     "email": {
       "from": "Brackwater Steel Supply <ar@brackwater-steel.example>",
-      "subject": "Invoice BS-1182 for Halbrook",
+      "subject": "Invoice BS-1182 for Vantore",
       "received_at": "2026-12-04T11:20:00-08:00"
     },
     "invoice_number": "BS-1182",
     "vendor_name": "Brackwater Steel Supply",
     "invoice_date": "2026-12-02",
     "po_number": "PO-10407",
-    "bill_to": "Halbrook",
+    "bill_to": "Vantore",
     "currency": "USD",
     "lines": [
       {
@@ -193,14 +193,14 @@
     "message_id": "msg-2026-12-10-qf2304",
     "email": {
       "from": "Quillfeather Fasteners <billing@quillfeather-fasteners.example>",
-      "subject": "Invoice QF-2304 for Halbrook",
+      "subject": "Invoice QF-2304 for Vantore",
       "received_at": "2026-12-10T13:10:00-08:00"
     },
     "invoice_number": "QF-2304",
     "vendor_name": "Quillfeather Fasteners",
     "invoice_date": "2026-12-09",
     "po_number": "PO-10408",
-    "bill_to": "Halbrook",
+    "bill_to": "Vantore",
     "currency": "USD",
     "lines": [
       {
@@ -219,14 +219,14 @@
     "message_id": "msg-2026-12-04-mb7720",
     "email": {
       "from": "Marrowstone Bearings <ar@marrowstone-bearings.example>",
-      "subject": "Invoice MB-7720 for Halbrook",
+      "subject": "Invoice MB-7720 for Vantore",
       "received_at": "2026-12-04T14:02:00-08:00"
     },
     "invoice_number": "MB-7720",
     "vendor_name": "Marrowstone Bearings",
     "invoice_date": "2026-12-03",
     "po_number": "PO-10409",
-    "bill_to": "Halbrook",
+    "bill_to": "Vantore",
     "currency": "USD",
     "lines": [
       {
@@ -245,14 +245,14 @@
     "message_id": "msg-2026-12-01-pg3290",
     "email": {
       "from": "Pebblecrest Gaskets <billing@pebblecrest-gaskets.example>",
-      "subject": "Invoice PG-3290 for Halbrook",
+      "subject": "Invoice PG-3290 for Vantore",
       "received_at": "2026-12-01T15:30:00-08:00"
     },
     "invoice_number": "PG-3290",
     "vendor_name": "Pebblecrest Gaskets",
     "invoice_date": "2026-11-14",
     "po_number": "PO-10388",
-    "bill_to": "Halbrook",
+    "bill_to": "Vantore",
     "currency": "USD",
     "lines": [
       {
@@ -271,14 +271,14 @@
     "message_id": "msg-2026-12-11-fp5534",
     "email": {
       "from": "Fernhollow Packaging <billing@fernhollow-packaging.example>",
-      "subject": "Invoice FP-5534 for Halbrook",
+      "subject": "Invoice FP-5534 for Vantore",
       "received_at": "2026-12-11T07:55:00-08:00"
     },
     "invoice_number": "FP-5534",
     "vendor_name": "Fernhollow Packaging",
     "invoice_date": "2026-12-10",
     "po_number": null,
-    "bill_to": "Halbrook",
+    "bill_to": "Vantore",
     "currency": "USD",
     "lines": [
       {
@@ -297,14 +297,14 @@
     "message_id": "msg-2026-12-11-th4422",
     "email": {
       "from": "Tindlewood Hydraulics <invoices@tindlewood-hydraulics.example>",
-      "subject": "Invoice TH-4422 for Halbrook",
+      "subject": "Invoice TH-4422 for Vantore",
       "received_at": "2026-12-11T08:20:00-08:00"
     },
     "invoice_number": "TH-4422",
     "vendor_name": "Tindlewood Hydraulics",
     "invoice_date": "2026-12-10",
     "po_number": "PO-10411",
-    "bill_to": "Halbrook",
+    "bill_to": "Vantore",
     "currency": "USD",
     "lines": [
       {
@@ -323,14 +323,14 @@
     "message_id": "msg-2026-12-03-le0931",
     "email": {
       "from": "Lumenford Electrical <invoices@lumenford-electrical.example>",
-      "subject": "Invoice LE-0931 for Halbrook",
+      "subject": "Invoice LE-0931 for Vantore",
       "received_at": "2026-12-03T08:48:00-08:00"
     },
     "invoice_number": "LE-0931",
     "vendor_name": "Lumenford Electrical",
     "invoice_date": "2026-12-01",
     "po_number": "PO-10412",
-    "bill_to": "Halbrook",
+    "bill_to": "Vantore",
     "currency": "USD",
     "lines": [
       {
@@ -349,14 +349,14 @@
     "message_id": "msg-2026-12-02-bs1195",
     "email": {
       "from": "Brackwater Steel Supply <ar@brackwater-steel.example>",
-      "subject": "Invoice BS-1195 for Halbrook",
+      "subject": "Invoice BS-1195 for Vantore",
       "received_at": "2026-12-02T09:15:00-08:00"
     },
     "invoice_number": "BS-1195",
     "vendor_name": "Brackwater Steel Supply",
     "invoice_date": "2026-12-01",
     "po_number": "PO-10413",
-    "bill_to": "Halbrook",
+    "bill_to": "Vantore",
     "currency": "USD",
     "lines": [
       {
@@ -375,14 +375,14 @@
     "message_id": "msg-2026-12-11-mb7735",
     "email": {
       "from": "Marrowstone Bearings <ar@marrowstone-bearings.example>",
-      "subject": "Invoice MB-7735 for Halbrook",
+      "subject": "Invoice MB-7735 for Vantore",
       "received_at": "2026-12-11T09:40:00-08:00"
     },
     "invoice_number": "MB-7735",
     "vendor_name": "Marrowstone Bearings",
     "invoice_date": "2026-12-10",
     "po_number": "PO-10414",
-    "bill_to": "Halbrook",
+    "bill_to": "Vantore",
     "currency": "USD",
     "lines": [
       {
@@ -401,14 +401,14 @@
     "message_id": "msg-2026-12-02-qf2311",
     "email": {
       "from": "Quillfeather Fasteners <billing@quillfeather-fasteners.example>",
-      "subject": "Invoice QF-2311 for Halbrook",
+      "subject": "Invoice QF-2311 for Vantore",
       "received_at": "2026-12-02T10:05:00-08:00"
     },
     "invoice_number": "QF-2311",
     "vendor_name": "Quillfeather Fasteners",
     "invoice_date": "2026-11-30",
     "po_number": "PO-10395",
-    "bill_to": "Halbrook",
+    "bill_to": "Vantore",
     "currency": "USD",
     "lines": [
       {
@@ -427,14 +427,14 @@
     "message_id": "msg-2026-12-02-pg3315",
     "email": {
       "from": "Pebblecrest Gaskets <billing@pebblecrest-gaskets.example>",
-      "subject": "Invoice PG-3315 for Halbrook",
+      "subject": "Invoice PG-3315 for Vantore",
       "received_at": "2026-12-02T10:30:00-08:00"
     },
     "invoice_number": "PG-3315",
     "vendor_name": "Pebblecrest Gaskets",
     "invoice_date": "2026-12-01",
     "po_number": "PO-10415",
-    "bill_to": "Halbrook",
+    "bill_to": "Vantore",
     "currency": "USD",
     "lines": [
       {
@@ -453,14 +453,14 @@
     "message_id": "msg-2026-12-03-th4430",
     "email": {
       "from": "Tindlewood Hydraulics <invoices@tindlewood-hydraulics.example>",
-      "subject": "Invoice TH-4430 for Halbrook",
+      "subject": "Invoice TH-4430 for Vantore",
       "received_at": "2026-12-03T11:00:00-08:00"
     },
     "invoice_number": "TH-4430",
     "vendor_name": "Tindlewood Hydraulics",
     "invoice_date": "2026-12-01",
     "po_number": "PO-10416",
-    "bill_to": "Halbrook",
+    "bill_to": "Vantore",
     "currency": "USD",
     "lines": [
       {
@@ -479,14 +479,14 @@
     "message_id": "msg-2026-12-11-le0944",
     "email": {
       "from": "Lumenford Electrical <invoices@lumenford-electrical.example>",
-      "subject": "Invoice LE-0944 for Halbrook",
+      "subject": "Invoice LE-0944 for Vantore",
       "received_at": "2026-12-11T11:30:00-08:00"
     },
     "invoice_number": "LE-0944",
     "vendor_name": "Lumenford Electrical",
     "invoice_date": "",
     "po_number": "PO-10417",
-    "bill_to": "Halbrook",
+    "bill_to": "Vantore",
     "currency": "USD",
     "lines": [
       {
@@ -505,14 +505,14 @@
     "message_id": "msg-2026-12-11-fp5541",
     "email": {
       "from": "Fernhollow Packaging <billing@fernholow-packaging.example>",
-      "subject": "Invoice FP-5541 for Halbrook",
+      "subject": "Invoice FP-5541 for Vantore",
       "received_at": "2026-12-11T11:45:00-08:00"
     },
     "invoice_number": "FP-5541",
     "vendor_name": "Fernhollow Packaging",
     "invoice_date": "2026-12-10",
     "po_number": "PO-10418",
-    "bill_to": "Halbrook",
+    "bill_to": "Vantore",
     "currency": "USD",
     "lines": [
       {

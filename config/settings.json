@@ -1,6 +1,6 @@
 {
-  "_note": "Local copy of the Settings Doc. From step 2 the Google Doc is the source and this file is the test fixture. Every value is a working assumption for Halbrook's AP lead to confirm.",
-  "client_name": "Halbrook",
+  "_note": "Local copy of the Settings Doc. From step 2 the Google Doc is the source and this file is the test fixture. Every value is a working assumption for Vantore's AP lead to confirm.",
+  "client_name": "Vantore",
   "currency": "USD",
   "steps": {
     "1": "Invoice arrives",
@@ -19,28 +19,28 @@
     "ap_team": {
       "name": "Maya",
       "role": "AP team",
-      "email": "maya@halbrook.example",
+      "email": "maya@vantore.example",
       "channel": "#ap-agent",
       "slack_user": "U0DEMOMAYA"
     },
     "ap_lead": {
       "name": "Jordan",
       "role": "AP lead",
-      "email": "jordan@halbrook.example",
+      "email": "jordan@vantore.example",
       "channel": "#ap-agent",
       "slack_user": "U0DEMOJORDAN"
     },
     "procurement": {
       "name": "Luis",
       "role": "Procurement",
-      "email": "luis@halbrook.example",
+      "email": "luis@vantore.example",
       "channel": "#procurement",
       "slack_user": ""
     },
     "warehouse": {
       "name": "Dana",
       "role": "Warehouse",
-      "email": "dana@halbrook.example",
+      "email": "dana@vantore.example",
       "channel": "#warehouse",
       "slack_user": ""
     }

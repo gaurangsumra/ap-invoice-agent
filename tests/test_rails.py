@@ -45,7 +45,7 @@ class DummyDataOnly(unittest.TestCase):
     def test_a_real_looking_contact_stops_the_run(self):
         s = settings_mod.load()
         contacts = copy.deepcopy(s.contacts)
-        contacts["procurement"]["email"] = "dana@halbrook.com"
+        contacts["procurement"]["email"] = "dana@vantore.com"
         import dataclasses
         with self.assertRaises(rails.RailError):
             rails.check_dummy_only(data_io.load_seed(), dataclasses.replace(s, contacts=contacts))

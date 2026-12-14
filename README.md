@@ -2,7 +2,7 @@
 
 An agent for an accounts payable (AP) team. It reads emailed invoices, enters each one on record, matches it against the purchase order (PO) and the goods receipt, and sends every mismatch to the person who owns it as a Slack card with a drafted next step. Nothing posts until someone on the AP team clicks Approve.
 
-I built it as the working prototype behind a 30-day launch plan for Halbrook, a fictional mid-size industrial parts manufacturer whose AP team keys about 750 invoices a month by hand. The plan is in [docs/launch-plan.pdf](docs/launch-plan.pdf). Every vendor, PO, receipt and invoice here is invented, on `.example` domains.
+I built it as the working prototype behind a 30-day launch plan for Vantore, a fictional mid-size industrial parts manufacturer whose AP team keys about 750 invoices a month by hand. The plan is in [docs/launch-plan.pdf](docs/launch-plan.pdf), and a 7-minute demo of the agent running in Slack, Gmail and Sheets is in [this Drive folder](https://drive.google.com/drive/folders/1iXE32RZmppjP36920-9J-zYJoUCVtq77). Every vendor, PO, receipt and invoice here is invented, on `.example` domains.
 
 ## How the work is split
 

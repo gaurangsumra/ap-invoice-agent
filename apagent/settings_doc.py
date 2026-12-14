@@ -13,7 +13,7 @@ import html
 
 from . import settings as settings_mod
 
-INTRO = ("Every value here is a working assumption for Halbrook's AP lead to confirm. "
+INTRO = ("Every value here is a working assumption for Vantore's AP lead to confirm. "
          "The agent reads this Doc at the start of every run. Change a value, run again, and the result follows.")
 CLIENT_FIELDS = {"client_name": "Client name", "currency": "Currency"}
 ROLE_LABELS = {"ap_team": "AP team", "ap_lead": "AP lead", "procurement": "Procurement", "warehouse": "Warehouse"}

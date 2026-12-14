@@ -114,7 +114,7 @@ class Layout(Base):
     def test_summary_then_cards_and_drafts_in_its_thread_then_ready_to_post(self):
         self.start()
         top = self.slack.posts[0]
-        self.assertEqual(top.text.split("\n")[0], "Halbrook AP run · Run date: Fri, Dec 11 · Scope: every invoice "
+        self.assertEqual(top.text.split("\n")[0], "Vantore AP run · Run date: Fri, Dec 11 · Scope: every invoice "
                                                   "received by Dec 11 · 20 invoices: 10 matched, 10 with mismatches")
         self.assertIsNone(top.thread_ts)
         self.assertTrue(all(p.thread_ts == top.ts for p in self.slack.posts[1:]))
@@ -379,7 +379,7 @@ class Commands(Base):
 
     def test_chat_runs_post_the_same_thing_and_say_where(self):
         reply = self.agent.run_for_chat("2026-12-11")
-        self.assertIn("Done, posted in #ap-agent, in the run's thread: Halbrook AP run", reply)
+        self.assertIn("Done, posted in #ap-agent, in the run's thread: Vantore AP run", reply)
         self.assertEqual(len(self.agent.cards), 11)
 
 

@@ -61,7 +61,7 @@ class InSlack(Base):
     def test_last_week_shows_four_invoices_on_four_cards(self):
         self.start("last week")
         top = self.slack.posts[0].text.split("\n")[0]
-        self.assertEqual(top, "Halbrook AP run · Run date: Fri, Dec 11 · Scope: last 7 days, Dec 5 to Dec 11 · "
+        self.assertEqual(top, "Vantore AP run · Run date: Fri, Dec 11 · Scope: last 7 days, Dec 5 to Dec 11 · "
                               "6 invoices: 2 matched, 4 with mismatches")
         self.assertEqual(sorted((c.result.invoice_number, c.finding.code) for c in self.agent.cards.values()), [
             ("FP-5534", "MISSING_PO"), ("FP-5541", "SENDER_NOT_ON_RECORD"),   # one card, both phishing signals
@@ -136,9 +136,9 @@ class OneThread(Base):
         reply = self.agent.run_for_chat("2026-12-11", "recent")
         self.agent.run_for_chat("2026-12-11", "older")
         self.agent.reply_to = None
-        self.assertTrue(reply.startswith("Done, posted below in this thread: Halbrook AP run"))
+        self.assertTrue(reply.startswith("Done, posted below in this thread: Vantore AP run"))
         self.assertTrue(all(p.thread_ts == "100.000" for p in self.slack.posts if p.channel == "C_ap-agent"))
-        tops = [p.text.split("\n")[0] for p in self.slack.posts if p.text.startswith("Halbrook AP run")]
+        tops = [p.text.split("\n")[0] for p in self.slack.posts if p.text.startswith("Vantore AP run")]
         self.assertEqual(len(tops), 2)
         self.assertIn("Scope: last 7 days", tops[0])
         self.assertIn("Scope: received before Dec 5", tops[1])

@@ -37,7 +37,7 @@ class Page(unittest.TestCase):
         status, html = self.get("/")
         self.assertEqual(status, 200)
         self.assertIn("<title>AP Agent Dashboard</title>", html)
-        self.assertIn("<h1>Halbrook AP Agent dashboard</h1>", html)
+        self.assertIn("<h1>Vantore AP Agent dashboard</h1>", html)
 
     def test_runs_json_is_the_run_log(self):
         _, body = self.get("/runs.json")
@@ -60,7 +60,7 @@ class Page(unittest.TestCase):
 
     def test_sections_top_to_bottom(self):
         html = self.html()
-        order = ["<h1>Halbrook AP Agent dashboard</h1>", "<h2>KPIs vs target</h2>",
+        order = ["<h1>Vantore AP Agent dashboard</h1>", "<h2>KPIs vs target</h2>",
                  "<h2>Effort and Cost, latest run (Estimate)</h2>", "<h2>Counter metrics, latest run</h2>", "<h2>Runs</h2>"]
         self.assertEqual(sorted(order, key=html.index), order)
 

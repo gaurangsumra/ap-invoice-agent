@@ -101,7 +101,7 @@ def _open(link):
 
 
 def summary(settings, results, as_of, received, period=None, scope=None):
-    """"Halbrook AP run · Run date: Fri, Dec 11 · Scope: last 7 days, Dec 5 to Dec 11 · 6 invoices: 2 matched,
+    """"Vantore AP run · Run date: Fri, Dec 11 · Scope: last 7 days, Dec 5 to Dec 11 · 6 invoices: 2 matched,
     4 with mismatches". scope: what the run covers. Without one, every invoice received by the run date."""
     n = lambda kind: sum(r.posting == kind for r in results)  # noqa: E731
     d = date.fromisoformat(str(as_of)[:10])
