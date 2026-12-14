@@ -1,0 +1,36 @@
+[
+  {
+    "vendor_id": "V107",
+    "invoice_number": "PG-3290",
+    "po_number": "PO-10388",
+    "invoice_date": "2026-11-14",
+    "total": "1104.00",
+    "status": "posted",
+    "posted_on": "2026-11-24",
+    "source_message_id": "msg-2026-11-14-pg3290",
+    "lines": [
+      {
+        "po_line": 1,
+        "sku": "PG-SW2",
+        "qty": 120
+      }
+    ]
+  },
+  {
+    "vendor_id": "V101",
+    "invoice_number": "QF-2240",
+    "po_number": "PO-10395",
+    "invoice_date": "2026-11-13",
+    "total": "580.00",
+    "status": "posted",
+    "posted_on": "2026-11-20",
+    "source_message_id": "msg-2026-11-13-qf2240",
+    "lines": [
+      {
+        "po_line": 1,
+        "sku": "QF-FB10",
+        "qty": 1000
+      }
+    ]
+  }
+]

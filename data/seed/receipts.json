@@ -1,0 +1,170 @@
+[
+  {
+    "receipt_id": "GR-5001",
+    "po_number": "PO-10388",
+    "line_no": 1,
+    "qty_received": 120,
+    "date_received": "2026-11-10",
+    "delivery_note": "DN-PG-881"
+  },
+  {
+    "receipt_id": "GR-5002",
+    "po_number": "PO-10395",
+    "line_no": 1,
+    "qty_received": 1000,
+    "date_received": "2026-11-12",
+    "delivery_note": "DN-QF-412"
+  },
+  {
+    "receipt_id": "GR-5010",
+    "po_number": "PO-10401",
+    "line_no": 1,
+    "qty_received": 2000,
+    "date_received": "2026-12-02",
+    "delivery_note": "DN-QF-430"
+  },
+  {
+    "receipt_id": "GR-5011",
+    "po_number": "PO-10401",
+    "line_no": 2,
+    "qty_received": 2000,
+    "date_received": "2026-12-02",
+    "delivery_note": "DN-QF-430"
+  },
+  {
+    "receipt_id": "GR-5012",
+    "po_number": "PO-10402",
+    "line_no": 1,
+    "qty_received": 300,
+    "date_received": "2026-12-03",
+    "delivery_note": "DN-MB-207"
+  },
+  {
+    "receipt_id": "GR-5013",
+    "po_number": "PO-10403",
+    "line_no": 1,
+    "qty_received": 1200,
+    "date_received": "2026-12-03",
+    "delivery_note": "DN-FP-118"
+  },
+  {
+    "receipt_id": "GR-5014",
+    "po_number": "PO-10404",
+    "line_no": 1,
+    "qty_received": 40,
+    "date_received": "2026-12-04",
+    "delivery_note": "DN-LE-062"
+  },
+  {
+    "receipt_id": "GR-5015",
+    "po_number": "PO-10405",
+    "line_no": 1,
+    "qty_received": 150,
+    "date_received": "2026-12-04",
+    "delivery_note": "DN-PG-903"
+  },
+  {
+    "receipt_id": "GR-5016",
+    "po_number": "PO-10406",
+    "line_no": 1,
+    "qty_received": 80,
+    "date_received": "2026-12-07",
+    "delivery_note": "DN-TH-331"
+  },
+  {
+    "receipt_id": "GR-5017",
+    "po_number": "PO-10407",
+    "line_no": 1,
+    "qty_received": 120,
+    "date_received": "2026-12-07",
+    "delivery_note": "DN-BS-540"
+  },
+  {
+    "receipt_id": "GR-5018",
+    "po_number": "PO-10408",
+    "line_no": 1,
+    "qty_received": 5000,
+    "date_received": "2026-12-08",
+    "delivery_note": "DN-QF-437"
+  },
+  {
+    "receipt_id": "GR-5019",
+    "po_number": "PO-10409",
+    "line_no": 1,
+    "qty_received": 250,
+    "date_received": "2026-12-03",
+    "delivery_note": "DN-MB-211"
+  },
+  {
+    "receipt_id": "GR-5020",
+    "po_number": "PO-10409",
+    "line_no": 1,
+    "qty_received": 150,
+    "date_received": "2026-12-09",
+    "delivery_note": "DN-MB-219"
+  },
+  {
+    "receipt_id": "GR-5021",
+    "po_number": "PO-10410",
+    "line_no": 1,
+    "qty_received": 60,
+    "date_received": "2026-12-08",
+    "delivery_note": "DN-FP-124"
+  },
+  {
+    "receipt_id": "GR-5022",
+    "po_number": "PO-10411",
+    "line_no": 1,
+    "qty_received": 12,
+    "date_received": "2026-12-08",
+    "delivery_note": "DN-TH-340"
+  },
+  {
+    "receipt_id": "GR-5023",
+    "po_number": "PO-10413",
+    "line_no": 1,
+    "qty_received": 90,
+    "date_received": "2026-12-08",
+    "delivery_note": "DN-BS-548"
+  },
+  {
+    "receipt_id": "GR-5024",
+    "po_number": "PO-10414",
+    "line_no": 1,
+    "qty_received": 800,
+    "date_received": "2026-12-09",
+    "delivery_note": "DN-MB-224"
+  },
+  {
+    "receipt_id": "GR-5025",
+    "po_number": "PO-10415",
+    "line_no": 1,
+    "qty_received": 40,
+    "date_received": "2026-12-09",
+    "delivery_note": "DN-TH-344"
+  },
+  {
+    "receipt_id": "GR-5026",
+    "po_number": "PO-10416",
+    "line_no": 1,
+    "qty_received": 16,
+    "date_received": "2026-12-09",
+    "delivery_note": "DN-TH-349"
+  },
+  {
+    "receipt_id": "GR-5027",
+    "po_number": "PO-10417",
+    "line_no": 1,
+    "qty_received": 150,
+    "date_received": "2026-12-09",
+    "delivery_note": "DN-LE-071"
+  },
+  {
+    "receipt_id": "GR-5028",
+    "po_number": "PO-10418",
+    "line_no": 1,
+    "qty_received": 200,
+    "date_received": "2026-12-09",
+    "delivery_note": "DN-FP-131"
+  }
+]

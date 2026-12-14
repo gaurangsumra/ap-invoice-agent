@@ -1,0 +1,28 @@
+[
+  {
+    "message_id": "msg-2026-12-14-le0944",
+    "email": {
+      "from": "Lumenford Electrical <invoices@lumenford-electrical.example>",
+      "subject": "Invoice LE-0944 for Halbrook",
+      "received_at": "2026-12-14T09:10:00-08:00"
+    },
+    "invoice_number": "LE-0944",
+    "vendor_name": "Lumenford Electrical",
+    "invoice_date": "2026-12-10",
+    "po_number": "PO-10417",
+    "bill_to": "Halbrook",
+    "currency": "USD",
+    "lines": [
+      {
+        "sku": "LE-WS20",
+        "description": "Wall switch 20 A",
+        "qty": 150,
+        "unit": "EA",
+        "unit_price": "6.40",
+        "amount": "960.00"
+      }
+    ],
+    "total": "960.00",
+    "bank_account": "****6038"
+  }
+]

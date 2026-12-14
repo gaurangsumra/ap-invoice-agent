@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AP Agent Dashboard</title>
+<style>
+  :root {
+    --ink: #1A1A1A; --grey: #66666B; --panel: #EEEEF1; --line: #DCDCE1; --bg: #FFFFFF;
+    --lime: #E9FA63; --lavender: #E5DEFC; --below: #B42318;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.45 Arial, Helvetica, sans-serif; }
+  main { max-width: 1180px; margin: 0 auto; padding: 28px 24px 48px; }
+  h1 { font-size: 26px; margin: 0 0 20px; }
+  h2 { font-size: 16px; margin: 28px 0 12px; }
+  h3 { font-size: 14px; margin: 0 0 10px; }
+  .grey { color: var(--grey); }
+  sup { line-height: 0; font-size: 9px; }   /* keeps the Scope and Value numbers level with the others */
+  .grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  .span2 { grid-column: span 2; }
+  .span3 { grid-column: span 3; }
+  .tile { background: var(--panel); border-radius: 10px; padding: 14px 16px; display: flex; flex-direction: column; min-width: 0; }
+  .tile.lime { background: var(--lime); }
+  .cap { font-size: 12px; font-weight: bold; letter-spacing: 0.05em; color: var(--grey); }
+  .tile.lime .cap { color: #4A4A3A; }
+  .big { font-size: 34px; font-weight: bold; margin: 6px 0 2px; font-variant-numeric: tabular-nums; }
+  .lbl { font-weight: bold; }
+  .det { color: var(--grey); font-size: 13px; margin-top: 4px; flex: 1; }
+  .tile.lime .det { color: #4A4A3A; }
+  .bottom { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 12px;
+            padding-top: 8px; border-top: 1px solid rgba(26, 26, 26, 0.15); font-size: 12px; }
+  .pill { border-radius: 999px; padding: 2px 9px; font-size: 12px; font-weight: bold; background: var(--bg); white-space: nowrap; }
+  .pill.below { color: var(--below); }
+  .foot { color: var(--grey); font-size: 12px; margin: 8px 0 0; }
+  table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  th { text-align: left; font-size: 12px; color: var(--grey); font-weight: normal; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+  td { padding: 9px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .num { text-align: right; }
+  .tag { display: inline-block; border-radius: 999px; padding: 1px 8px; font-size: 12px; font-weight: bold; margin-left: 8px; }
+  .tag.human { background: var(--lavender); }
+  .tag.agent { background: var(--lime); }
+  .effort td, .effort th { font-size: 14px; }
+  .effort td { padding: 14px 8px; }
+  .savings .big { font-size: 28px; }
+  .savings .pair { display: flex; gap: 24px; }
+  .panel { background: var(--panel); border-radius: 10px; padding: 14px 16px; min-width: 0; }
+  .flags { list-style: none; margin: 0; padding: 0; }
+  .flags li { padding: 5px 0; border-bottom: 1px solid var(--line); }
+  .flags li:last-child { border-bottom: 0; }
+  .flags b { display: inline-block; min-width: 76px; }
+  .chart { margin-bottom: 14px; }
+  .chart svg { width: 100%; height: auto; display: block; }
+  .chart text { font: 11px Arial, Helvetica, sans-serif; fill: var(--grey); }
+  .chart .bar { fill: var(--ink); }
+  .chart .grid { stroke: var(--line); }
+  .chart .target { stroke: var(--ink); stroke-dasharray: 5 4; }
+  .error { color: var(--below); }
+  .scroll { overflow-x: auto; }
+  [hidden] { display: none !important; }
+  @media (max-width: 860px) {
+    .grid4 { grid-template-columns: 1fr 1fr; }
+    .span3 { grid-column: span 2; }
+  }
+  @media (max-width: 520px) {
+    main { padding: 20px 16px 40px; }
+    .grid4 { grid-template-columns: 1fr; }
+    .span2, .span3 { grid-column: auto; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Halbrook AP Agent dashboard</h1>
+  <p class="grey" id="unreachable" hidden>Run log not reachable</p>
+  <p id="empty" hidden>No runs yet. Start one from Slack with /ap-run</p>
+
+  <div id="content" hidden>
+    <h2>KPIs vs target</h2>
+    <div class="grid4">
+      <div class="tile lime" id="k-scope"><div class="cap">SCOPE<sup>1</sup></div><div class="big"></div><div class="lbl">automation rate</div><div class="det"></div><div class="bottom"><span>Target 80%</span><span class="pill"></span></div></div>
+      <div class="tile lime" id="k-value"><div class="cap">VALUE<sup>1</sup></div><div class="big"></div><div class="lbl">human hours saved</div><div class="det"></div><div class="bottom"><span>Target 165 hours a month</span><span class="pill"></span></div></div>
+      <div class="tile" id="k-accuracy"><div class="cap">ACCURACY</div><div class="big"></div><div class="lbl">mismatches identified</div><div class="det"></div><div class="bottom"><span>Target 100%</span><span class="pill"></span></div></div>
+      <div class="tile" id="k-reliability"><div class="cap">RELIABILITY</div><div class="big"></div><div class="lbl">runs without errors</div><div class="det"></div><div class="bottom"><span>Target 100%</span><span class="pill"></span></div></div>
+    </div>
+    <p class="foot"><sup>1</sup> Scope and value KPIs to be aligned once the W1 baseline is set</p>
+
+    <h2>Effort and Cost, latest run (Estimate)</h2>
+    <div class="grid4">
+      <div class="span3 scroll"><table class="effort" id="effort">
+        <thead><tr><th></th><th class="num">Invoices</th><th class="num">Human hours</th><th class="num">Cost (USD)</th></tr></thead>
+        <tbody></tbody>
+      </table></div>
+      <div class="tile lime savings" id="savings"><div class="cap">Savings, latest run</div>
+        <div class="pair"><div><div class="big" id="saved-hours"></div><div class="lbl">hours</div></div>
+        <div><div class="big" id="saved-cost"></div><div class="lbl">Cost (USD)</div></div></div></div>
+    </div>
+    <p class="foot" id="effort-note"></p>
+
+    <h2>Counter metrics, latest run</h2>
+    <div class="grid4">
+      <div class="tile" id="k-fake"><div class="cap">DUPLICATE OR FAKE INVOICE</div><div class="big"></div><div class="lbl">duplicate or fake postings</div><div class="det"></div><div class="bottom"><span>Target 0 in weekly check</span><span class="pill"></span></div></div>
+      <div class="tile" id="k-missed"><div class="cap">INVOICE MISSED</div><div class="big"></div><div class="lbl">invoices missed</div><div class="det"></div><div class="bottom"><span>Target 0 in daily check</span><span class="pill"></span></div></div>
+      <div class="panel span2" id="flag-panel"><h3>Mismatches flagged, latest run</h3><ul class="flags"></ul></div>
+    </div>
+
+    <h2>Runs</h2>
+    <div class="chart" id="chart" hidden><h3>Automation rate by run</h3><div id="chart-svg"></div></div>
+    <div class="scroll"><table id="runs-table"><thead><tr>
+      <th>Time</th><th>As of</th><th class="num">Invoices</th><th class="num">Matched</th><th class="num">Mismatches</th>
+      <th class="num">Mismatches missed</th><th>Error</th><th class="num">Run time</th><th class="num">Model usage (USD)</th>
+    </tr></thead><tbody></tbody></table></div>
+  </div>
+</main>
+<script>
+const q = (s, el = document) => el.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const pct = (a, b) => b ? Math.round(100 * a / b) : 0;
+const time = iso => new Date(iso).toLocaleString("en-US", {month: "short", day: "numeric", hour: "numeric", minute: "2-digit"});
+const day = iso => new Date(iso + "T12:00:00").toLocaleDateString("en-US", {month: "short", day: "numeric"});
+const plain = n => String(Number(n));   // 24.00 -> 24, 7.5 -> 7.5
+
+// Only touch the page where something changed, so nothing flickers and the scroll stays put.
+function set(el, html) { if (el.innerHTML !== html) el.innerHTML = html; }
+
+function tile(id, big, detail, onTarget) {
+  const el = q("#" + id);
+  set(q(".big", el), esc(big));
+  set(q(".det", el), esc(detail));
+  const pill = q(".pill", el);
+  set(pill, onTarget == null ? "" : (onTarget ? "On target" : "Below target"));
+  pill.classList.toggle("below", onTarget === false);
+  pill.hidden = onTarget == null;
+}
+
+function chart(runs) {
+  const W = 760, H = 200, L = 40, R = 10, T = 14, B = 26, w = W - L - R, h = H - T - B;
+  const y = v => T + h - (v / 100) * h;
+  const slot = w / runs.length, bw = Math.min(34, slot * 0.6);
+  let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Automation rate by run">`;
+  for (const v of [0, 50, 100]) s += `<line class="grid" x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}"/><text x="${L - 6}" y="${y(v) + 4}" text-anchor="end">${v}%</text>`;
+  runs.forEach((r, i) => {
+    const x = L + slot * i + (slot - bw) / 2;
+    const v = r.error ? 0 : r.rate;
+    const bh = (v / 100) * h;
+    if (r.error) s += `<text x="${x + bw / 2}" y="${T + h - 6}" text-anchor="middle">Stopped</text>`;
+    else s += `<rect class="bar" x="${x}" y="${T + h - bh}" width="${bw}" height="${bh}" rx="3"><title>Run ${i + 1}: ${v}%</title></rect>`;
+    s += `<text x="${x + bw / 2}" y="${H - 8}" text-anchor="middle">${i + 1}</text>`;
+  });
+  s += `<line class="target" x1="${L}" x2="${W - R}" y1="${y(80)}" y2="${y(80)}"/><text x="${W - R}" y="${y(80) - 5}" text-anchor="end">Target 80%</text></svg>`;
+  return s;
+}
+
+function render(data) {
+  q("#unreachable").hidden = true;
+  const runs = data.run_lines || [];
+  q("#empty").hidden = runs.length > 0;
+  q("#content").hidden = runs.length === 0;
+  if (!runs.length) return;
+
+  const last = data.latest;                       // the latest run that finished
+  const errors = runs.filter(r => r.error).length;
+  const e = data.effort, a = data.accuracy, base = data.baseline || {};
+
+  if (last) {
+    const invoices = last.logged - last.replaced, mism = last.held + last.waiting;
+    const scope = pct(last.matched, invoices);
+    tile("k-scope", scope + "%", `${last.matched} of ${invoices} invoices matched, ${mism} mismatches`, scope >= 80);
+    if (e) tile("k-value", e.hours_saved, `of ${e.hours_manual} hours on these ${e.invoices} invoices (Estimate)`,
+                e.share_pct >= data.value_target_pct);
+    if (a) tile("k-accuracy", (a.total ? pct(a.flagged, a.total) : 100) + "%",
+                `${a.flagged} of ${a.total} mismatches identified, ${a.missed} missed, ${a.matched_flagged} matched invoices flagged, against the answer key`,
+                a.missed === 0);
+    const posted = last.duplicate_or_fake_posted;
+    tile("k-fake", posted == null ? "Not recorded" : String(posted),
+         `${last.duplicate_or_fake_held ?? 0} flagged and held before posting`, posted == null ? null : posted === 0);
+    const gone = last.received - last.logged;
+    tile("k-missed", String(gone), `${last.received} received, ${last.logged} logged`, gone === 0);
+    set(q("#flag-panel ul"), a && a.lines.length
+      ? a.lines.map(l => `<li><b>${esc(l.invoice)}</b> ${esc(l.flags.join(", "))}</li>`).join("")
+      : '<li class="grey">No mismatches in the latest run</li>');
+  }
+  const clean = runs.length - errors;
+  tile("k-reliability", pct(clean, runs.length) + "%",
+       `${clean} of ${runs.length} ${runs.length === 1 ? "run" : "runs"} finished, ${errors} with errors`, errors === 0);
+
+  if (e) {
+    set(q("#effort tbody"),
+      `<tr><td>Manual invoice processing today<span class="tag human">Human</span></td><td class="num">${e.invoices}</td><td class="num">${e.hours_manual}</td><td class="num">${e.cost_manual}</td></tr>` +
+      `<tr><td>Invoice processing with AP Agent<span class="tag agent">Agent</span></td><td class="num">${e.invoices}</td><td class="num">${e.hours_agent}</td><td class="num">${e.cost_agent}</td></tr>`);
+    set(q("#saved-hours"), esc(e.hours_saved));
+    set(q("#saved-cost"), esc(e.cost_saved));
+    const model = e.per_invoice_usd ? ` (USD ${e.per_invoice_usd} per invoice in this prototype)` : "";
+    set(q("#effort-note"), esc(`Estimates as per current assumptions: ${plain(base.minutes_by_hand_clean)} minutes per matched invoice and ` +
+      `${plain(base.minutes_by_hand_mismatch)} per mismatch today; With AP Agent: ${plain(base.minutes_with_agent_clean)} minute to approve a matched invoice and ` +
+      `${plain(base.minutes_with_agent_mismatch)} per mismatch; USD ${plain(base.hourly_wage_usd)} an hour; Cost is staff time only, excluding platform fees and model usage${model}`));
+  }
+
+  const chartBox = q("#chart");
+  chartBox.hidden = runs.length < 3;
+  if (runs.length >= 3) set(q("#chart-svg"), chart(runs));
+
+  set(q("#runs-table tbody"), runs.slice().reverse().map(r => {
+    const cost = r.model_usd ?? "";
+    return `<tr><td>${esc(time(r.at))}</td><td>${esc(day(r.as_of))}${r.period ? `<br><span class="grey">${esc(r.period)}</span>` : ""}</td>
+      <td class="num">${r.error ? "" : r.invoices}</td><td class="num">${r.error ? "" : r.matched}</td>
+      <td class="num">${r.mismatches ?? ""}</td><td class="num">${r.missed ?? ""}</td>
+      <td>${r.error ? `<span class="error">${esc(r.error)}</span>` : '<span class="grey">None</span>'}</td>
+      <td class="num">${esc(r.seconds)} s</td><td class="num">${cost}</td></tr>`;
+  }).join(""));
+}
+
+async function refresh() {
+  try {
+    const res = await fetch("runs.json", {cache: "no-store"});
+    const data = await res.json();
+    if (!res.ok) throw new Error(data.error || res.status);
+    render(data);
+  } catch (err) {
+    q("#unreachable").hidden = false;   // the last numbers stay on screen
+  }
+}
+refresh();
+setInterval(refresh, 5000);
+</script>
+</body>
+</html>

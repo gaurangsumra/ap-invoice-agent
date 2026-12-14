@@ -1,0 +1,58 @@
+[
+  {
+    "vendor_id": "V101",
+    "name": "Quillfeather Fasteners",
+    "email": "billing@quillfeather-fasteners.example",
+    "currency": "USD",
+    "country": "US",
+    "bank_account": "****4821"
+  },
+  {
+    "vendor_id": "V102",
+    "name": "Marrowstone Bearings",
+    "email": "ar@marrowstone-bearings.example",
+    "currency": "USD",
+    "country": "US",
+    "bank_account": "****3307"
+  },
+  {
+    "vendor_id": "V103",
+    "name": "Tindlewood Hydraulics",
+    "email": "invoices@tindlewood-hydraulics.example",
+    "currency": "USD",
+    "country": "US",
+    "bank_account": "****5512"
+  },
+  {
+    "vendor_id": "V104",
+    "name": "Fernhollow Packaging",
+    "email": "billing@fernhollow-packaging.example",
+    "currency": "USD",
+    "country": "US",
+    "bank_account": "****1946"
+  },
+  {
+    "vendor_id": "V105",
+    "name": "Brackwater Steel Supply",
+    "email": "ar@brackwater-steel.example",
+    "currency": "USD",
+    "country": "US",
+    "bank_account": "****8270"
+  },
+  {
+    "vendor_id": "V106",
+    "name": "Lumenford Electrical",
+    "email": "invoices@lumenford-electrical.example",
+    "currency": "USD",
+    "country": "US",
+    "bank_account": "****6038"
+  },
+  {
+    "vendor_id": "V107",
+    "name": "Pebblecrest Gaskets",
+    "email": "billing@pebblecrest-gaskets.example",
+    "currency": "USD",
+    "country": "US",
+    "bank_account": "****2759"
+  }
+]

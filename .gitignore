@@ -1,0 +1,8 @@
+.env
+*.env
+client_secret*.json
+token*.json
+__pycache__/
+.venv/
+data/run/
+.DS_Store

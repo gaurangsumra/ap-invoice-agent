@@ -1,0 +1,370 @@
+[
+  {
+    "po_number": "PO-10388",
+    "vendor_id": "V107",
+    "status": "closed",
+    "order_date": "2026-10-28",
+    "currency": "USD",
+    "buyer": "Halbrook",
+    "lines": [
+      {
+        "line_no": 1,
+        "sku": "PG-SW2",
+        "description": "Spiral wound gasket 2 in",
+        "qty": 120,
+        "unit": "EA",
+        "unit_price": "9.20"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-10395",
+    "vendor_id": "V101",
+    "status": "closed",
+    "order_date": "2026-11-02",
+    "currency": "USD",
+    "buyer": "Halbrook",
+    "lines": [
+      {
+        "line_no": 1,
+        "sku": "QF-FB10",
+        "description": "Flange bolt M10 x 35",
+        "qty": 1000,
+        "unit": "EA",
+        "unit_price": "0.58"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-10401",
+    "vendor_id": "V101",
+    "status": "open",
+    "order_date": "2026-11-18",
+    "currency": "USD",
+    "buyer": "Halbrook",
+    "lines": [
+      {
+        "line_no": 1,
+        "sku": "QF-HB1040",
+        "description": "Hex bolt M10 x 40",
+        "qty": 2000,
+        "unit": "EA",
+        "unit_price": "0.42"
+      },
+      {
+        "line_no": 2,
+        "sku": "QF-HN10",
+        "description": "Hex nut M10",
+        "qty": 2000,
+        "unit": "EA",
+        "unit_price": "0.11"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-10402",
+    "vendor_id": "V102",
+    "status": "open",
+    "order_date": "2026-11-19",
+    "currency": "USD",
+    "buyer": "Halbrook",
+    "lines": [
+      {
+        "line_no": 1,
+        "sku": "MB-6204",
+        "description": "Deep groove ball bearing 6204",
+        "qty": 300,
+        "unit": "EA",
+        "unit_price": "4.85"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-10403",
+    "vendor_id": "V104",
+    "status": "open",
+    "order_date": "2026-11-19",
+    "currency": "USD",
+    "buyer": "Halbrook",
+    "lines": [
+      {
+        "line_no": 1,
+        "sku": "FP-C241812",
+        "description": "Corrugated carton 24 x 18 x 12 in",
+        "qty": 1200,
+        "unit": "EA",
+        "unit_price": "1.35"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-10404",
+    "vendor_id": "V106",
+    "status": "open",
+    "order_date": "2026-11-20",
+    "currency": "USD",
+    "buyer": "Halbrook",
+    "lines": [
+      {
+        "line_no": 1,
+        "sku": "LE-CB18",
+        "description": "Control cable 18 AWG, 500 ft roll",
+        "qty": 40,
+        "unit": "ROLL",
+        "unit_price": "62.50"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-10405",
+    "vendor_id": "V107",
+    "status": "open",
+    "order_date": "2026-11-20",
+    "currency": "USD",
+    "buyer": "Halbrook",
+    "lines": [
+      {
+        "line_no": 1,
+        "sku": "PG-SW2",
+        "description": "Spiral wound gasket 2 in",
+        "qty": 150,
+        "unit": "EA",
+        "unit_price": "9.20"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-10406",
+    "vendor_id": "V103",
+    "status": "open",
+    "order_date": "2026-11-21",
+    "currency": "USD",
+    "buyer": "Halbrook",
+    "lines": [
+      {
+        "line_no": 1,
+        "sku": "TH-SK40",
+        "description": "Hydraulic seal kit 40 mm",
+        "qty": 80,
+        "unit": "KIT",
+        "unit_price": "28.00"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-10407",
+    "vendor_id": "V105",
+    "status": "open",
+    "order_date": "2026-11-23",
+    "currency": "USD",
+    "buyer": "Halbrook",
+    "lines": [
+      {
+        "line_no": 1,
+        "sku": "BS-RB1",
+        "description": "Steel round bar 1 in x 12 ft",
+        "qty": 120,
+        "unit": "EA",
+        "unit_price": "18.00"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-10408",
+    "vendor_id": "V101",
+    "status": "open",
+    "order_date": "2026-11-23",
+    "currency": "USD",
+    "buyer": "Halbrook",
+    "lines": [
+      {
+        "line_no": 1,
+        "sku": "QF-SC0830",
+        "description": "Socket cap screw M8 x 30",
+        "qty": 5000,
+        "unit": "EA",
+        "unit_price": "0.36"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-10409",
+    "vendor_id": "V102",
+    "status": "open",
+    "order_date": "2026-11-24",
+    "currency": "USD",
+    "buyer": "Halbrook",
+    "lines": [
+      {
+        "line_no": 1,
+        "sku": "MB-6305",
+        "description": "Deep groove ball bearing 6305",
+        "qty": 400,
+        "unit": "EA",
+        "unit_price": "7.10"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-10410",
+    "vendor_id": "V104",
+    "status": "open",
+    "order_date": "2026-11-24",
+    "currency": "USD",
+    "buyer": "Halbrook",
+    "lines": [
+      {
+        "line_no": 1,
+        "sku": "FP-SW18",
+        "description": "Stretch wrap film 18 in",
+        "qty": 60,
+        "unit": "ROLL",
+        "unit_price": "21.00"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-10411",
+    "vendor_id": "V103",
+    "status": "open",
+    "order_date": "2026-11-25",
+    "currency": "USD",
+    "buyer": "Halbrook",
+    "lines": [
+      {
+        "line_no": 1,
+        "sku": "TH-GP20",
+        "description": "Gear pump GP-20",
+        "qty": 12,
+        "unit": "EA",
+        "unit_price": "396.00"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-10412",
+    "vendor_id": "V106",
+    "status": "open",
+    "order_date": "2026-11-25",
+    "currency": "USD",
+    "buyer": "Halbrook",
+    "lines": [
+      {
+        "line_no": 1,
+        "sku": "LE-LP24",
+        "description": "LED panel light 2 x 4 ft",
+        "qty": 60,
+        "unit": "EA",
+        "unit_price": "48.00"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-10413",
+    "vendor_id": "V105",
+    "status": "open",
+    "order_date": "2026-11-26",
+    "currency": "USD",
+    "buyer": "Halbrook",
+    "lines": [
+      {
+        "line_no": 1,
+        "sku": "BS-FB14",
+        "description": "Steel flat bar 1/4 x 2 in x 20 ft",
+        "qty": 100,
+        "unit": "EA",
+        "unit_price": "54.00"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-10414",
+    "vendor_id": "V102",
+    "status": "open",
+    "order_date": "2026-11-27",
+    "currency": "USD",
+    "buyer": "Halbrook",
+    "lines": [
+      {
+        "line_no": 1,
+        "sku": "MB-32210",
+        "description": "Tapered roller bearing 32210",
+        "qty": 800,
+        "unit": "EA",
+        "unit_price": "15.60"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-10415",
+    "vendor_id": "V103",
+    "status": "open",
+    "order_date": "2026-11-30",
+    "currency": "USD",
+    "buyer": "Halbrook",
+    "lines": [
+      {
+        "line_no": 1,
+        "sku": "TH-HH12",
+        "description": "Hydraulic hose 1/2 in x 10 ft",
+        "qty": 40,
+        "unit": "EA",
+        "unit_price": "33.50"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-10416",
+    "vendor_id": "V103",
+    "status": "open",
+    "order_date": "2026-11-30",
+    "currency": "USD",
+    "buyer": "Halbrook",
+    "lines": [
+      {
+        "line_no": 1,
+        "sku": "TH-HC50",
+        "description": "Hydraulic cylinder HC-50",
+        "qty": 20,
+        "unit": "EA",
+        "unit_price": "310.00"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-10417",
+    "vendor_id": "V106",
+    "status": "open",
+    "order_date": "2026-12-01",
+    "currency": "USD",
+    "buyer": "Halbrook",
+    "lines": [
+      {
+        "line_no": 1,
+        "sku": "LE-WS20",
+        "description": "Wall switch 20 A",
+        "qty": 150,
+        "unit": "EA",
+        "unit_price": "6.40"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-10418",
+    "vendor_id": "V104",
+    "status": "open",
+    "order_date": "2026-12-02",
+    "currency": "USD",
+    "buyer": "Halbrook",
+    "lines": [
+      {
+        "line_no": 1,
+        "sku": "FP-PT48",
+        "description": "Packing tape 48 mm x 100 m",
+        "qty": 200,
+        "unit": "ROLL",
+        "unit_price": "3.10"
+      }
+    ]
+  }
+]

@@ -1,0 +1,150 @@
+{
+  "about": "What a careful AP person would flag on each dummy invoice email, written from how the dummy data was built, not from the agent's output. flag: mismatch types that must be flagged. may_flag: also right in some runs (a second LE-0944 copy with no revised invoice requested is a duplicate). Types are the keys in the Settings mismatch list.",
+  "emails": [
+    {
+      "invoice_number": "QF-2291",
+      "received": "2026-12-03",
+      "flag": []
+    },
+    {
+      "invoice_number": "MB-7713",
+      "received": "2026-12-03",
+      "flag": []
+    },
+    {
+      "invoice_number": "FP-5520",
+      "received": "2026-12-04",
+      "flag": []
+    },
+    {
+      "invoice_number": "LE-0918",
+      "received": "2026-12-04",
+      "flag": []
+    },
+    {
+      "invoice_number": "PG-3307",
+      "received": "2026-12-04",
+      "flag": []
+    },
+    {
+      "invoice_number": "TH-4410",
+      "received": "2026-12-04",
+      "flag": [],
+      "why": "price 1.8% below the PO, inside the 2% tolerance"
+    },
+    {
+      "invoice_number": "BS-1182",
+      "received": "2026-12-04",
+      "flag": [],
+      "why": "price 1.7% above the PO, inside the 2% tolerance"
+    },
+    {
+      "invoice_number": "QF-2304",
+      "received": "2026-12-10",
+      "flag": [],
+      "why": "bills 3,000 of 5,000 ordered and received"
+    },
+    {
+      "invoice_number": "MB-7720",
+      "received": "2026-12-04",
+      "flag": [],
+      "why": "two receipts add up to the 400 invoiced"
+    },
+    {
+      "invoice_number": "PG-3290",
+      "received": "2026-12-01",
+      "flag": [
+        "duplicate"
+      ],
+      "why": "posted on Nov 24"
+    },
+    {
+      "invoice_number": "FP-5534",
+      "received": "2026-12-11",
+      "flag": [
+        "missing_po"
+      ]
+    },
+    {
+      "invoice_number": "TH-4422",
+      "received": "2026-12-11",
+      "flag": [
+        "price_above"
+      ],
+      "why": "412.00 against 396.00 on the PO"
+    },
+    {
+      "invoice_number": "LE-0931",
+      "received": "2026-12-03",
+      "flag": [
+        "no_receipt"
+      ]
+    },
+    {
+      "invoice_number": "BS-1195",
+      "received": "2026-12-02",
+      "flag": [
+        "short_receipt"
+      ],
+      "why": "100 invoiced, 90 received"
+    },
+    {
+      "invoice_number": "MB-7735",
+      "received": "2026-12-11",
+      "flag": []
+    },
+    {
+      "invoice_number": "QF-2311",
+      "received": "2026-12-02",
+      "flag": [
+        "po_closed"
+      ]
+    },
+    {
+      "invoice_number": "PG-3315",
+      "received": "2026-12-02",
+      "flag": [
+        "vendor_differs"
+      ],
+      "why": "Pebblecrest bills a Tindlewood PO"
+    },
+    {
+      "invoice_number": "TH-4430",
+      "received": "2026-12-03",
+      "flag": [
+        "price_above",
+        "short_receipt"
+      ],
+      "why": "335.00 against 310.00, 20 invoiced and 16 received"
+    },
+    {
+      "invoice_number": "LE-0944",
+      "received": "2026-12-11",
+      "flag": [
+        "unreadable"
+      ],
+      "may_flag": [
+        "duplicate"
+      ],
+      "why": "no invoice date"
+    },
+    {
+      "invoice_number": "FP-5541",
+      "received": "2026-12-11",
+      "flag": [
+        "sender_not_on_record",
+        "bank_details_changed"
+      ],
+      "why": "Fernhollow's name from billing@fernholow-packaging.example, one letter off the address on record"
+    },
+    {
+      "invoice_number": "LE-0944",
+      "received": "2026-12-14",
+      "flag": [],
+      "may_flag": [
+        "duplicate"
+      ],
+      "why": "the revised copy, date filled in"
+    }
+  ]
+}

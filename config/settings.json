@@ -1,0 +1,70 @@
+{
+  "_note": "Local copy of the Settings Doc. From step 2 the Google Doc is the source and this file is the test fixture. Every value is a working assumption for Halbrook's AP lead to confirm.",
+  "client_name": "Halbrook",
+  "currency": "USD",
+  "steps": {
+    "1": "Invoice arrives",
+    "2": "Invoice entry on record",
+    "3": "Three-way match",
+    "4": "Mismatches flagged and chased",
+    "5": "Approval and posting"
+  },
+  "rules": {
+    "price_tolerance_pct": "2",
+    "quantity_tolerance_pct": "1",
+    "receipt_wait_working_days": "3",
+    "approval_limit_usd": "No limit"
+  },
+  "contacts": {
+    "ap_team": {
+      "name": "Maya",
+      "role": "AP team",
+      "email": "maya@halbrook.example",
+      "channel": "#ap-agent",
+      "slack_user": "U0DEMOMAYA"
+    },
+    "ap_lead": {
+      "name": "Jordan",
+      "role": "AP lead",
+      "email": "jordan@halbrook.example",
+      "channel": "#ap-agent",
+      "slack_user": "U0DEMOJORDAN"
+    },
+    "procurement": {
+      "name": "Luis",
+      "role": "Procurement",
+      "email": "luis@halbrook.example",
+      "channel": "#procurement",
+      "slack_user": ""
+    },
+    "warehouse": {
+      "name": "Dana",
+      "role": "Warehouse",
+      "email": "dana@halbrook.example",
+      "channel": "#warehouse",
+      "slack_user": ""
+    }
+  },
+  "owners": {
+    "duplicate": "ap_team",
+    "vendor_unknown": "ap_team",
+    "sender_not_on_record": "ap_team",
+    "bank_details_changed": "ap_team",
+    "unreadable": "vendor",
+    "lines_dont_add_up": "vendor",
+    "po_closed": "procurement",
+    "po_line_incomplete": "procurement",
+    "receipt_incomplete": "warehouse",
+    "missing_po": "procurement",
+    "vendor_differs": "procurement",
+    "line_not_on_po": "procurement",
+    "currency_differs": "procurement",
+    "unit_differs": "procurement",
+    "price_above": "procurement",
+    "price_below": "procurement",
+    "over_po_qty": "procurement",
+    "over_receipt": "procurement",
+    "no_receipt": "warehouse",
+    "short_receipt": "procurement"
+  }
+}
